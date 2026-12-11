@@ -7,3 +7,6 @@ bin/
 /benchmark
 benchmark_*.csv
 benchmark_*.json
+
+# Local MCP config may contain secrets; configure via environment only
+.mcp.json
